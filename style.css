@@ -1,8 +1,10 @@
 body {
     font-family: Arial;
     text-align: center;
+
 }
 
 button {
     padding: 8px;
+    gap:1px;
 }
